@@ -1,0 +1,5 @@
+.claude-flow/
+.swarm/
+.playwright-mcp/
+.claude/
+*.png.tmp

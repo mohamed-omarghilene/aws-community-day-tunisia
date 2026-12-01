@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: Khomsa">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M94 128V72a8 8 0 0 1 16 0V58a10 10 0 0 1 20 0V72a8 8 0 0 1 16 0V128C160 122 172 118 178 108 182 126 172 150 150 164 140 172 130 176 120 176 110 176 100 172 90 164 68 150 58 126 62 108 68 118 80 122 94 128Z"/>
+    <path d="M110 72v40M130 72v40" stroke-width="1.8"/>
+    <path d="M98 140Q120 122 142 140 120 158 98 140Z"/>
+    <circle cx="120" cy="140" r="6.5" fill="#a166ff" stroke="none"/>
+    <path d="M60 70v10M55 75h10M180 70v10M175 75h10" stroke="#a166ff" stroke-width="2.2"/>
+
+
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>

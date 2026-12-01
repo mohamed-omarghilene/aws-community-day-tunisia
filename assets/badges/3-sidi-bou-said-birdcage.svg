@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: Sidi Bou Said birdcage">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="120" cy="36" r="4.5"/>
+    <circle cx="120" cy="49" r="5" fill="#a166ff"/>
+    <path d="M78 150V104Q78 64 120 56 162 64 162 104V150"/>
+    <path d="M92 150V104Q92 70 120 56M106 150V100Q106 72 120 56M120 150V56M134 150V100Q134 72 120 56M148 150V104Q148 70 120 56" stroke-width="1.8"/>
+    <path d="M78 104h84M78 128h84" stroke="#a166ff"/>
+    <path d="M109 150v-13a11 11 0 0 1 22 0v13Z" fill="#a166ff"/>
+    <path d="M74 150h92v13H74ZM84 163v7M156 163v7"/>
+
+<path d="M54.6 87.65A12 12 0 1 0 54.6 104.35 9.4 9.4 0 1 1 54.6 87.65Z" fill="#a166ff" stroke="none"/><polygon points="55.0,91.4 56.1,94.5 59.4,94.6 56.8,96.6 57.7,99.7 55.0,97.9 52.3,99.7 53.2,96.6 50.6,94.6 53.9,94.5" fill="#fff" stroke="none"/><g fill="#fff" stroke="none"><ellipse cx="192" cy="88.0" rx="3.6" ry="6.6" transform="rotate(0 192 95)"/><ellipse cx="192" cy="88.0" rx="3.6" ry="6.6" transform="rotate(72 192 95)"/><ellipse cx="192" cy="88.0" rx="3.6" ry="6.6" transform="rotate(144 192 95)"/><ellipse cx="192" cy="88.0" rx="3.6" ry="6.6" transform="rotate(216 192 95)"/><ellipse cx="192" cy="88.0" rx="3.6" ry="6.6" transform="rotate(288 192 95)"/><circle cx="192" cy="95" r="2.6" fill="#a166ff"/></g><path d="M48 128v10M43 133h10M192 124v10M187 129h10" stroke="#a166ff" stroke-width="2.2"/>
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>

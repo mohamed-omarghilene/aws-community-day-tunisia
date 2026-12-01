@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: Machmoum, the jasmine bouquet">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M110 120 117 184h6l7-64"/>
+    <path d="M111 132l18 6M112 144l16 6M113 156l14 6M114 168l12 6" stroke="#a166ff" stroke-width="2"/>
+    <g fill="#fff" stroke="#161e2d" stroke-width="1.2"><ellipse cx="78.7" cy="119.0" rx="4.2" ry="8.5" transform="rotate(-110 78.7 119.0)"/><ellipse cx="76.0" cy="105.3" rx="4.2" ry="8.5" transform="rotate(-92 76.0 105.3)"/><ellipse cx="77.8" cy="91.4" rx="4.2" ry="8.5" transform="rotate(-73 77.8 91.4)"/><ellipse cx="84.0" cy="78.8" rx="4.2" ry="8.5" transform="rotate(-55 84.0 78.8)"/><ellipse cx="93.7" cy="68.7" rx="4.2" ry="8.5" transform="rotate(-37 93.7 68.7)"/><ellipse cx="106.2" cy="62.2" rx="4.2" ry="8.5" transform="rotate(-18 106.2 62.2)"/><ellipse cx="120.0" cy="60.0" rx="4.2" ry="8.5" transform="rotate(0 120.0 60.0)"/><ellipse cx="133.8" cy="62.2" rx="4.2" ry="8.5" transform="rotate(18 133.8 62.2)"/><ellipse cx="146.3" cy="68.7" rx="4.2" ry="8.5" transform="rotate(37 146.3 68.7)"/><ellipse cx="156.0" cy="78.8" rx="4.2" ry="8.5" transform="rotate(55 156.0 78.8)"/><ellipse cx="162.2" cy="91.4" rx="4.2" ry="8.5" transform="rotate(73 162.2 91.4)"/><ellipse cx="164.0" cy="105.3" rx="4.2" ry="8.5" transform="rotate(92 164.0 105.3)"/><ellipse cx="161.3" cy="119.0" rx="4.2" ry="8.5" transform="rotate(110 161.3 119.0)"/><ellipse cx="91.8" cy="114.3" rx="4.2" ry="8.5" transform="rotate(-110 91.8 114.3)"/><ellipse cx="90.3" cy="100.1" rx="4.2" ry="8.5" transform="rotate(-82 90.3 100.1)"/><ellipse cx="95.4" cy="86.8" rx="4.2" ry="8.5" transform="rotate(-55 95.4 86.8)"/><ellipse cx="106.1" cy="77.4" rx="4.2" ry="8.5" transform="rotate(-28 106.1 77.4)"/><ellipse cx="120.0" cy="74.0" rx="4.2" ry="8.5" transform="rotate(0 120.0 74.0)"/><ellipse cx="133.9" cy="77.4" rx="4.2" ry="8.5" transform="rotate(28 133.9 77.4)"/><ellipse cx="144.6" cy="86.8" rx="4.2" ry="8.5" transform="rotate(55 144.6 86.8)"/><ellipse cx="149.7" cy="100.1" rx="4.2" ry="8.5" transform="rotate(82 149.7 100.1)"/><ellipse cx="148.2" cy="114.3" rx="4.2" ry="8.5" transform="rotate(110 148.2 114.3)"/><ellipse cx="105.0" cy="109.5" rx="4.2" ry="8.5" transform="rotate(-110 105.0 109.5)"/><ellipse cx="106.9" cy="94.8" rx="4.2" ry="8.5" transform="rotate(-55 106.9 94.8)"/><ellipse cx="120.0" cy="88.0" rx="4.2" ry="8.5" transform="rotate(0 120.0 88.0)"/><ellipse cx="133.1" cy="94.8" rx="4.2" ry="8.5" transform="rotate(55 133.1 94.8)"/><ellipse cx="135.0" cy="109.5" rx="4.2" ry="8.5" transform="rotate(110 135.0 109.5)"/></g>
+    <g fill="#fff" stroke="none"><ellipse cx="120" cy="97.7" rx="3.2" ry="5.9" transform="rotate(0 120 104)"/><ellipse cx="120" cy="97.7" rx="3.2" ry="5.9" transform="rotate(72 120 104)"/><ellipse cx="120" cy="97.7" rx="3.2" ry="5.9" transform="rotate(144 120 104)"/><ellipse cx="120" cy="97.7" rx="3.2" ry="5.9" transform="rotate(216 120 104)"/><ellipse cx="120" cy="97.7" rx="3.2" ry="5.9" transform="rotate(288 120 104)"/><circle cx="120" cy="104" r="2.3" fill="#a166ff"/></g>
+
+
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: Tunis clock tower">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+    <pattern id="lattice" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0 6 6M6 0 0 6" stroke="#a166ff" stroke-width="1.1" fill="none"/>
+    </pattern>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- crescent and star, jasmine, sparkles -->
+    <g transform="translate(6 -14)"><path d="M54.6 87.65A12 12 0 1 0 54.6 104.35 9.4 9.4 0 1 1 54.6 87.65Z" fill="#a166ff" stroke="none"/>
+    <polygon points="55.0,91.4 56.1,94.5 59.4,94.6 56.8,96.6 57.7,99.7 55.0,97.9 52.3,99.7 53.2,96.6 50.6,94.6 53.9,94.5" fill="#fff" stroke="none"/></g>
+    <g fill="#fff" stroke="none"><ellipse cx="186" cy="75" rx="3.6" ry="6.6" transform="rotate(0 186 82)"/><ellipse cx="186" cy="75" rx="3.6" ry="6.6" transform="rotate(72 186 82)"/><ellipse cx="186" cy="75" rx="3.6" ry="6.6" transform="rotate(144 186 82)"/><ellipse cx="186" cy="75" rx="3.6" ry="6.6" transform="rotate(216 186 82)"/><ellipse cx="186" cy="75" rx="3.6" ry="6.6" transform="rotate(288 186 82)"/><circle cx="186" cy="82" r="2.6" fill="#a166ff"/></g>
+    <path d="M50 118v10M45 123h10M190 112v10M185 117h10" stroke="#a166ff" stroke-width="2.2"/>
+
+    <!-- fountain jets behind the tower -->
+    <path d="M68 186v-34M82 186v-20M158 186v-20M172 186v-34" stroke="#a166ff" stroke-width="2.2"/>
+    <path d="M63 157q5-12 10 0M78 170q4-9 8 0M154 170q4-9 8 0M167 157q5-12 10 0" stroke="#a166ff" stroke-width="1.8"/>
+
+    <!-- tower: lattice-covered, in two sections -->
+    <path d="M98 186 104 132h32l6 54Z" fill="#161e2d" stroke="none"/><path d="M108 132V42h24v90Z" fill="#161e2d" stroke="none"/>
+    <path d="M98 186 104 132h32l6 54Z" fill="url(#lattice)" stroke="none"/><path d="M108 132V42h24v90Z" fill="url(#lattice)" stroke="none"/>
+    <path d="M102.0 150H138.0M100.0 168H140.0M108 111h24M108 90h24" stroke-width="1.5"/>
+    <path d="M98 186 104 132h32l6 54Z"/><path d="M108 132V42h24v90Z"/>
+    <path d="M101 132h38"/>
+    <circle cx="102" cy="128" r="2" fill="#fff" stroke="none"/><circle cx="138" cy="128" r="2" fill="#fff" stroke="none"/>
+
+    <!-- clock face, flush with the shaft, and the pyramid top -->
+    <path d="M108 44h24v25h-24Z" fill="#fff"/>
+    <circle cx="120" cy="56" r="9.5" fill="#fff" stroke="#a166ff" stroke-width="2"/>
+    <path d="M127.6 56.0L125.8 56.0M126.6 59.8L125.0 58.9M123.8 62.6L122.9 61.0M120.0 63.6L120.0 61.8M116.2 62.6L117.1 61.0M113.4 59.8L115.0 58.9M112.4 56.0L114.2 56.0M113.4 52.2L115.0 53.1M116.2 49.4L117.1 51.0M120.0 48.4L120.0 50.2M123.8 49.4L122.9 51.0M126.6 52.2L125.0 53.1" stroke="#161e2d" stroke-width="1"/>
+    <path d="M120 56h-5.5M120 56l4.5 5" stroke="#161e2d" stroke-width="1.9"/>
+    <path d="M109 42 120 24l11 18Z" fill="#a166ff"/>
+    <path d="M120 24v-6" stroke-width="1.8"/>
+
+    <!-- basin -->
+    <path d="M58 186a62 8 0 0 0 124 0" fill="#161e2d"/>
+    <path d="M58 186h34M148 186h34"/>
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>

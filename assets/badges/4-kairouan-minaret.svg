@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: Great Mosque of Kairouan">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- courtyard wall with its arcade -->
+    <path d="M38 182v-36h50M152 146h50v36" fill="#161e2d"/>
+    <path d="M40.0 146v-4a2.6 2.6 0 0 1 5.2 0v4M47.8 146v-4a2.6 2.6 0 0 1 5.2 0v4M55.5 146v-4a2.6 2.6 0 0 1 5.2 0v4M63.3 146v-4a2.6 2.6 0 0 1 5.2 0v4M71.0 146v-4a2.6 2.6 0 0 1 5.2 0v4M78.8 146v-4a2.6 2.6 0 0 1 5.2 0v4M156.0 146v-4a2.6 2.6 0 0 1 5.2 0v4M163.8 146v-4a2.6 2.6 0 0 1 5.2 0v4M171.5 146v-4a2.6 2.6 0 0 1 5.2 0v4M179.3 146v-4a2.6 2.6 0 0 1 5.2 0v4M187.0 146v-4a2.6 2.6 0 0 1 5.2 0v4M194.8 146v-4a2.6 2.6 0 0 1 5.2 0v4" stroke-width="1.8"/>
+    <path d="M43.5 182V169.0A5.3 5.3 0 1 1 52.5 169.0V182M71.5 182V169.0A5.3 5.3 0 1 1 80.5 169.0V182M159.5 182V169.0A5.3 5.3 0 1 1 168.5 169.0V182M187.5 182V169.0A5.3 5.3 0 1 1 196.5 169.0V182" stroke-width="1.8"/>
+    <path d="M57.5 182V169.0A5.3 5.3 0 1 1 66.5 169.0V182ZM173.5 182V169.0A5.3 5.3 0 1 1 182.5 169.0V182Z" fill="#a166ff" stroke="none"/>
+    <path d="M38 158h46M156 158h46" stroke-width="1.2" stroke="#a166ff"/>
+
+    <!-- base tier -->
+    <path d="M86 182 91 98h58l5 84Z" fill="#161e2d"/>
+    <path d="M91.8 110H148.2M91.1 122H148.9M90.4 134H149.6M89.6 146H150.4M88.9 158H151.1M88.2 170H151.8" stroke="#a166ff" stroke-width="1.1" opacity=".75"/>
+    <path d="M92.0 98v-4a2.6 2.6 0 0 1 5.2 0v4M99.3 98v-4a2.6 2.6 0 0 1 5.2 0v4M106.5 98v-4a2.6 2.6 0 0 1 5.2 0v4M113.8 98v-4a2.6 2.6 0 0 1 5.2 0v4M121.0 98v-4a2.6 2.6 0 0 1 5.2 0v4M128.3 98v-4a2.6 2.6 0 0 1 5.2 0v4M135.5 98v-4a2.6 2.6 0 0 1 5.2 0v4M142.8 98v-4a2.6 2.6 0 0 1 5.2 0v4" stroke-width="1.8"/>
+    <path d="M113.5 182V167.0A7.7 7.7 0 1 1 126.5 167.0V182" fill="#161e2d"/>
+    <path d="M110 160h20" stroke-width="1.6"/>
+    <path d="M116.5 150V143.0A3.5 3.5 0 0 1 123.5 143.0V150ZM116.5 133V126.0A3.5 3.5 0 0 1 123.5 126.0V133ZM116.5 116V109.0A3.5 3.5 0 0 1 123.5 109.0V116Z" fill="#a166ff" stroke="none"/>
+
+    <!-- second tier with blind arches -->
+    <path d="M102 98V68h36v30" fill="#161e2d"/>
+    <path d="M105.5 94V81.0A3.5 3.5 0 0 1 112.5 81.0V94M127.5 94V81.0A3.5 3.5 0 0 1 134.5 81.0V94" stroke-width="1.6"/>
+    <path d="M116.5 94V81.0A3.5 3.5 0 0 1 123.5 81.0V94Z" fill="#a166ff" stroke="none"/>
+    <path d="M103.0 68v-4a2.6 2.6 0 0 1 5.2 0v4M110.2 68v-4a2.6 2.6 0 0 1 5.2 0v4M117.4 68v-4a2.6 2.6 0 0 1 5.2 0v4M124.6 68v-4a2.6 2.6 0 0 1 5.2 0v4M131.8 68v-4a2.6 2.6 0 0 1 5.2 0v4" stroke-width="1.8"/>
+
+    <!-- lantern and ribbed dome -->
+    <path d="M110 68V48h20v20" fill="#161e2d"/>
+    <path d="M113.0 64V56.0A2.5 2.5 0 0 1 118.0 56.0V64ZM122.0 64V56.0A2.5 2.5 0 0 1 127.0 56.0V64Z" fill="#a166ff" stroke="none"/>
+    <path d="M107 48h26"/>
+    <path d="M110 48Q110 32 120 29 130 32 130 48" fill="#161e2d"/>
+    <path d="M115 48Q115 35 120 29M125 48Q125 35 120 29M120 48V29" stroke-width="1.3"/>
+    <path d="M120 29v-9" stroke-width="1.8"/>
+    <circle cx="120" cy="24" r="2" fill="#a166ff" stroke="none"/><circle cx="120" cy="19" r="1.5" fill="#fff" stroke="none"/>
+
+    <path d="M30 182h180"/>
+    <g transform="translate(2 -6)"><path d="M54.6 87.65A12 12 0 1 0 54.6 104.35 9.4 9.4 0 1 1 54.6 87.65Z" fill="#a166ff" stroke="none"/><polygon points="55.0,91.4 56.1,94.5 59.4,94.6 56.8,96.6 57.7,99.7 55.0,97.9 52.3,99.7 53.2,96.6 50.6,94.6 53.9,94.5" fill="#fff" stroke="none"/></g>
+    <g fill="#fff" stroke="none"><ellipse cx="190" cy="83" rx="3.6" ry="6.6" transform="rotate(0 190 90)"/><ellipse cx="190" cy="83" rx="3.6" ry="6.6" transform="rotate(72 190 90)"/><ellipse cx="190" cy="83" rx="3.6" ry="6.6" transform="rotate(144 190 90)"/><ellipse cx="190" cy="83" rx="3.6" ry="6.6" transform="rotate(216 190 90)"/><ellipse cx="190" cy="83" rx="3.6" ry="6.6" transform="rotate(288 190 90)"/><circle cx="190" cy="90" r="2.6" fill="#a166ff"/></g>
+    <path d="M52 118v8M48 122h8M188 116v8M184 120h8" stroke="#a166ff" stroke-width="2.2"/>
+
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>

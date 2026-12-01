@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: Harissa">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+    <path id="curve" d="M90 154Q120 165 150 154"/>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- a string of dried chillies -->
+    <path d="M50 60Q120 88 190 60" stroke-width="1.6"/>
+    <g transform="translate(64.0 65.0) rotate(-12)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 8.2-1.5 12.8 1 19C3.6 12.0 4.6 7.5 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g><g transform="translate(82.2 69.9) rotate(8)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 10.5-1.5 16.1 1 23C3.6 15.2 4.6 9.5 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g><g transform="translate(101.8 73.1) rotate(-6)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 8.8-1.5 13.6 1 20C3.6 12.8 4.6 8.0 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g><g transform="translate(120.0 74.0) rotate(0)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 11.0-1.5 17.0 1 24C3.6 16.0 4.6 10.0 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g><g transform="translate(138.2 73.1) rotate(6)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 8.8-1.5 13.6 1 20C3.6 12.8 4.6 8.0 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g><g transform="translate(157.8 69.9) rotate(-8)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 10.5-1.5 16.1 1 23C3.6 15.2 4.6 9.5 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g><g transform="translate(176.0 65.0) rotate(12)"><path d="M0 0v3" stroke-width="1.6"/><path d="M-3.6 4.5C-5 8.2-1.5 12.8 1 19C3.6 12.0 4.6 7.5 3.6 4.5 1.5 2.6-1.5 2.6-3.6 4.5Z" fill="#a166ff" stroke-width="1.4"/></g>
+
+    <!-- the tin -->
+    <path d="M82 110v68a38 10 0 0 0 76 0v-68" fill="#161e2d"/>
+    <ellipse cx="120" cy="110" rx="38" ry="10" fill="#161e2d"/>
+    <ellipse cx="120" cy="111" rx="31" ry="6.5" fill="#a166ff" stroke="none"/>
+    <path d="M100 111q8-5 16-1t16-2" stroke-width="1.6"/>
+    <path d="M82 110a38 10 0 0 0 76 0"/>
+    <path d="M82 116a38 10 0 0 0 76 0M82 172a38 10 0 0 0 76 0" stroke-width="1.3"/>
+
+    <!-- label: crescent and star, the name, a chilli -->
+    <path d="M82 124a38 10 0 0 0 76 0v42a38 10 0 0 1-76 0Z" fill="#a166ff" stroke-width="1.8"/>
+    <g transform="translate(120 141.5) scale(.42) translate(-50 -96)">
+      <path d="M54.6 87.65A12 12 0 1 0 54.6 104.35 9.4 9.4 0 1 1 54.6 87.65Z" fill="#fff" stroke="none"/>
+      <polygon points="55.0,91.4 56.1,94.5 59.4,94.6 56.8,96.6 57.7,99.7 55.0,97.9 52.3,99.7 53.2,96.6 50.6,94.6 53.9,94.5" fill="#fff" stroke="none"/>
+    </g>
+    <text font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="13.5" letter-spacing=".6" fill="#fff" stroke="none" text-anchor="middle"><textPath href="#curve" startOffset="50%">HARISSA</textPath></text>
+    <path d="M104 166c8 7 24 6 32-4-10 3-21 4-29 1Z" fill="#fff" stroke="none"/>
+    <path d="M105 166l-3-3" stroke-width="1.5"/>
+
+    <!-- fresh chillies -->
+    <path d="M54 126C48 146 54 168 74 184 68 164 68 146 68 128 64 122 58 122 54 126Z" fill="#a166ff"/>
+    <path d="M61 123q-1-8-8-11"/>
+    <path d="M59 134q-2 18 6 34" stroke-width="1.3"/>
+    <path d="M44 150C42 164 48 178 62 186 56 174 54 162 55 151 52 147 47 147 44 150Z" fill="#a166ff" stroke-width="2"/>
+    <path d="M50 148q-2-6-7-7" stroke-width="2"/>
+
+    <!-- garlic -->
+    <path d="M180 148C177 156 165 160 165 172 165 181 172 186 180 186 188 186 195 181 195 172 195 160 183 156 180 148Z" fill="#161e2d"/>
+    <path d="M180 148v-7M180 152C176 162 175 174 178 186M180 152C184 162 185 174 182 186" stroke-width="1.5"/>
+    <!-- olive oil drop -->
+    <path d="M168 122c-4 6-6 9-6 12a6 6 0 0 0 12 0c0-3-2-6-6-12Z" fill="#a166ff" stroke-width="1.8"/>
+
+    <path d="M52 190h136"/>
+    <path d="M196 104v8M192 108h8M40 108v8M36 112h8" stroke="#a166ff" stroke-width="2.2"/>
+
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>

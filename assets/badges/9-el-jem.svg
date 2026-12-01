@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AWS User Group Tunisia badge: El Jem amphitheatre">
+  <!-- Colours: Dark Squid #161E2D, Purple #A166FF and White only. -->
+  <defs>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161e2d"/><stop offset=".6" stop-color="#161e2d"/><stop offset="1" stop-color="#a166ff" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="hex"><path d="M120 10 215.3 65v110L120 230 24.7 175V65Z"/></clipPath>
+  </defs>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="#161e2d"/>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="url(#band)"/>
+  <g clip-path="url(#hex)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- outer wall -->
+    <path d="M44 92v70a76 22 0 0 0 152 0V92" fill="#161e2d"/>
+    <ellipse cx="120" cy="92" rx="76" ry="22" fill="#161e2d"/>
+    <!-- arena opening and seating rows -->
+    <ellipse cx="120" cy="93" rx="60" ry="15" stroke-width="1.8"/>
+    <ellipse cx="120" cy="95" rx="40" ry="9" fill="#a166ff" stroke="none"/>
+    <path d="M44 115.3a76 22 0 0 0 152 0M44 138.6a76 22 0 0 0 152 0" stroke-width="1.8"/>
+    <path d="M58.2 126.9V117.9A3.6 3.6 0 0 1 65.4 117.9V126.9M101.3 134.5V125.5A5.5 5.5 0 0 1 112.3 125.5V134.5M153.2 131.9V122.9A4.8 4.8 0 0 1 162.8 122.9V131.9M189.2 120.3V111.3A2.2 2.2 0 0 1 193.6 111.3V120.3M46.4 143.6V134.6A2.2 2.2 0 0 1 50.8 134.6V143.6M77.2 155.2V146.2A4.8 4.8 0 0 1 86.8 146.2V155.2M127.7 157.8V148.8A5.5 5.5 0 0 1 138.7 148.8V157.8M174.6 150.2V141.2A3.6 3.6 0 0 1 181.8 141.2V150.2M58.2 173.5V164.5A3.6 3.6 0 0 1 65.4 164.5V173.5M101.3 181.1V172.1A5.5 5.5 0 0 1 112.3 172.1V181.1M153.2 178.5V169.5A4.8 4.8 0 0 1 162.8 169.5V178.5M189.2 166.9V157.9A2.2 2.2 0 0 1 193.6 157.9V166.9" stroke-width="1.8"/>
+    <path d="M46.4 120.3V111.3A2.2 2.2 0 0 1 50.8 111.3V120.3ZM77.2 131.9V122.9A4.8 4.8 0 0 1 86.8 122.9V131.9ZM127.7 134.5V125.5A5.5 5.5 0 0 1 138.7 125.5V134.5ZM174.6 126.9V117.9A3.6 3.6 0 0 1 181.8 117.9V126.9ZM58.2 150.2V141.2A3.6 3.6 0 0 1 65.4 141.2V150.2ZM101.3 157.8V148.8A5.5 5.5 0 0 1 112.3 148.8V157.8ZM153.2 155.2V146.2A4.8 4.8 0 0 1 162.8 146.2V155.2ZM189.2 143.6V134.6A2.2 2.2 0 0 1 193.6 134.6V143.6ZM46.4 166.9V157.9A2.2 2.2 0 0 1 50.8 157.9V166.9ZM77.2 178.5V169.5A4.8 4.8 0 0 1 86.8 169.5V178.5ZM127.7 181.1V172.1A5.5 5.5 0 0 1 138.7 172.1V181.1ZM174.6 173.5V164.5A3.6 3.6 0 0 1 181.8 164.5V173.5Z" fill="#a166ff" stroke="none"/>
+    <g transform="translate(34 -44)"><path d="M54.6 87.65A12 12 0 1 0 54.6 104.35 9.4 9.4 0 1 1 54.6 87.65Z" fill="#a166ff" stroke="none"/><polygon points="55.0,91.4 56.1,94.5 59.4,94.6 56.8,96.6 57.7,99.7 55.0,97.9 52.3,99.7 53.2,96.6 50.6,94.6 53.9,94.5" fill="#fff" stroke="none"/></g>
+    <g fill="#fff" stroke="none"><ellipse cx="158" cy="43" rx="3.6" ry="6.6" transform="rotate(0 158 50)"/><ellipse cx="158" cy="43" rx="3.6" ry="6.6" transform="rotate(72 158 50)"/><ellipse cx="158" cy="43" rx="3.6" ry="6.6" transform="rotate(144 158 50)"/><ellipse cx="158" cy="43" rx="3.6" ry="6.6" transform="rotate(216 158 50)"/><ellipse cx="158" cy="43" rx="3.6" ry="6.6" transform="rotate(288 158 50)"/><circle cx="158" cy="50" r="2.6" fill="#a166ff"/></g>
+    <path d="M124 36v10M119 41h10" stroke="#a166ff" stroke-width="2.2"/>
+
+  </g>
+  <path d="M120 10 215.3 65v110L120 230 24.7 175V65Z" fill="none" stroke="#a166ff" stroke-width="7" stroke-linejoin="round"/>
+</svg>
