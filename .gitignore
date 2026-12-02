@@ -3,3 +3,5 @@
 .playwright-mcp/
 .claude/
 *.png.tmp
+studio/
+social/

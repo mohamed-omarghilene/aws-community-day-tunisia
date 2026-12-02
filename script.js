@@ -102,6 +102,7 @@ tick();
       card.append(face, el('b', '', sp.name));
       if (sp.role) card.append(el('span', 'sp-role', sp.role));
       if (sp.talk) card.append(el('em', '', sp.talk));
+      if (sp.workshop) card.append(el('em', '', 'Workshop: ' + sp.workshop));
       li.appendChild(card); list.appendChild(li);
     });
     hive.replaceWith(list);

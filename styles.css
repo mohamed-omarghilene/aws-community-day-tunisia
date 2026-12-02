@@ -211,6 +211,9 @@ main > section:not(.hero, .count) { padding: clamp(4.5rem, 10vw, 9rem) var(--gut
 .backers li { display: grid; gap: 1.5rem; padding: 1.75rem 2rem 2.25rem; border: 1px solid var(--line); border-top: 3px solid var(--purple); background: rgb(255 255 255 / .03); }
 .backers span { color: var(--mute); font-size: .95rem; }
 .backers a { display: grid; place-items: center; min-height: 7rem; }
+.backers .mark { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 1.1rem; min-height: 7rem; }
+.backers .mark img { max-height: 7rem; }
+.backers .mark b { font-size: 1.15rem; font-weight: 700; line-height: 1.2; max-width: 10ch; }
 .backers img { display: block; width: auto; height: auto; max-width: min(100%, 22rem); max-height: 6rem; transition: transform .4s cubic-bezier(.2, .8, .2, 1); }
 .backers a:hover img { transform: scale(1.05); }
 .sponsors p { font-size: 1.18rem; color: var(--mute); }
