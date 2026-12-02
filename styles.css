@@ -261,13 +261,14 @@ details p { padding: 0 0 1.5rem; color: var(--mute); }
 
 /* Speakers and programme filled from content.js */
 .speakers.has-lineup { grid-template-columns: minmax(0, 1fr); }
-.lineup { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr)); gap: 2.75rem 1.75rem; }
+.lineup { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 2.75rem 2rem; }
 .sp { display: grid; gap: .3rem; justify-items: start; color: inherit; text-decoration: none; }
 .sp-face { position: relative; width: 100%; max-width: 10rem; aspect-ratio: 1 / 1.1547; clip-path: var(--hex); background: var(--purple); display: grid; place-items: center; margin-bottom: .7rem; font-size: 2.2rem; font-weight: 700; color: var(--squid); transition: transform .4s cubic-bezier(.3, 1.4, .5, 1); }
 .sp-face img { position: absolute; inset: 3px; width: calc(100% - 6px); height: calc(100% - 6px); object-fit: cover; clip-path: var(--hex); }
 .sp:hover .sp-face { transform: scale(1.05) rotate(4deg); }
 .sp b { font-size: 1.15rem; line-height: 1.25; }
 .sp-role { color: var(--mute); font-size: .95rem; line-height: 1.35; }
+.sp-bio { color: var(--mute); font-size: .88rem; line-height: 1.45; margin-top: .35rem; }
 .sp em { font-style: normal; color: var(--purple-soft); font-size: .95rem; line-height: 1.35; }
 .agenda-title { margin-top: 4rem; font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 300; }
 .agenda { list-style: none; margin: 1.5rem 0 0; padding: 0; border-bottom: 1px solid var(--line); }
