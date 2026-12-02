@@ -87,11 +87,11 @@ tick();
   const hive = sec && sec.querySelector('.hive');
   if (hive && speakers.length) {
     const list = el('ul', 'lineup');
-    speakers.forEach(sp => {
-      const li = el('li');
-      const card = el(sp.link ? 'a' : 'div', 'sp');
-      if (sp.link) { card.href = sp.link; card.target = '_blank'; card.rel = 'noopener'; }
+    speakers.forEach((sp, i) => {
+      const li = el('li', 'sp');
+      const first = sp.name.split(/\s+/)[0];
       const initials = sp.name.split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+      const top = el('div', 'sp-top');
       const face = el('span', 'sp-face', initials);
       if (sp.photo) {
         const img = el('img');
@@ -99,12 +99,38 @@ tick();
         img.onerror = () => img.remove(); // falls back to initials
         face.appendChild(img);
       }
-      card.append(face, el('b', '', sp.name));
-      if (sp.role) card.append(el('span', 'sp-role', sp.role));
-      if (sp.talk) card.append(el('em', '', sp.talk));
-      if (sp.workshop) card.append(el('em', '', 'Workshop: ' + sp.workshop));
-      if (sp.bio) card.append(el('span', 'sp-bio', sp.bio));
-      li.appendChild(card); list.appendChild(li);
+      top.append(el('i', 'sp-dot a'), el('i', 'sp-dot b'), face);
+      const kind = sp.type || (sp.talk && sp.workshop ? 'Talk + Workshop' : sp.workshop ? 'Workshop' : sp.talk ? 'Talk' : '');
+      if (kind) top.append(el('span', 'sp-kind', kind));
+      li.append(top);
+      const name = el(sp.link ? 'a' : 'b', 'sp-name', sp.name);
+      if (sp.link) { name.href = sp.link; name.target = '_blank'; name.rel = 'noopener'; }
+      li.append(name);
+      if (sp.role) li.append(el('span', 'sp-role', sp.role));
+      [['On stage with', sp.talk], ['Workshop', sp.workshop]].forEach(([label, title]) => {
+        if (!title) return;
+        const t = el('div', 'sp-talk'); t.append(el('small', '', label), el('span', '', title)); li.append(t);
+      });
+      if (sp.bio) {
+        const id = 'sp-bio-' + i;
+        const more = el('button', 'sp-more', 'About ' + first); more.type = 'button';
+        more.setAttribute('aria-expanded', 'false'); more.setAttribute('aria-controls', id);
+        const bio = el('div', 'sp-bio'); bio.id = id;
+        const close = el('button', 'sp-close', 'Close'); close.type = 'button';
+        bio.append(el('b', '', sp.name), el('p', '', sp.bio), close);
+        const set = on => { li.classList.toggle('open', on); more.setAttribute('aria-expanded', on); bio.inert = !on; };
+        set(false);
+        more.addEventListener('click', () => { set(true); close.focus({ preventScroll: true }); });
+        close.addEventListener('click', () => { set(false); more.focus({ preventScroll: true }); });
+        li.addEventListener('mouseleave', () => set(false));
+        li.addEventListener('keydown', e => { if (e.key === 'Escape' && li.classList.contains('open')) { set(false); more.focus({ preventScroll: true }); } });
+        li.append(more, bio);
+      }
+      li.addEventListener('pointermove', e => {
+        const r = li.getBoundingClientRect();
+        li.style.setProperty('--mx', (e.clientX - r.left) + 'px'); li.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      }, { passive: true });
+      list.appendChild(li);
     });
     hive.replaceWith(list);
     sec.classList.add('has-lineup');
