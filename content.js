@@ -28,6 +28,8 @@ const SPEAKERS = [
     bio: "Lecturer at ISET Kélibia, with a master in networks and new IoT technologies." },
   { name: 'Mahdi Ben Fredj', role: 'Cybersecurity Engineering Student', talk: 'AWS Fundamentals', photo: 'assets/speakers/mahdi-ben-fredj.jpg',
     bio: "Cybersecurity engineering student with expertise in cloud computing, DevOps and cybersecurity. Holds multiple certifications from AWS, Red Hat, CompTIA and CWL." },
+  { name: 'Rim Taallah', role: 'University Lecturer, IT Business School', talk: 'Are LLMs the Future of Modelling Human Decisions?', photo: 'assets/speakers/rim-taallah.jpg',
+    bio: "University lecturer at IT Business School and PhD student at ENSI." },
   // { name: 'Full Name', role: 'Job title, Company', talk: 'Title of the talk', workshop: 'Title of the workshop', bio: 'Two or three lines about the speaker.', photo: 'assets/speakers/full-name.jpg', link: 'https://www.linkedin.com/in/...' },
 ];
 
