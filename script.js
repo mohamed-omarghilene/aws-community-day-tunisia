@@ -140,23 +140,86 @@ tick();
 
   const day = document.getElementById('day');
   if (day && program.length) {
+    const mins = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+    const marks = [...new Set(program.flatMap(it => [it.time, it.end].filter(Boolean)))].sort((x, y) => mins(x) - mins(y));
+    const rooms = [...new Set(program.map(it => it.room).filter(Boolean))];
+    const pauses = new Set(program.filter(it => !it.room).map(it => it.time));
     const list = el('ol', 'agenda');
+    const ticks = [], slots = [];
+    marks.slice(0, -1).forEach((m, i) => {
+      if (pauses.has(m)) return;
+      const t = el('li', 'tick', m);
+      t.setAttribute('aria-hidden', 'true');
+      t.style.setProperty('--r', i + 1);
+      ticks.push(t); list.appendChild(t);
+    });
     program.forEach(it => {
-      const li = el('li');
-      const body = el('div');
-      body.append(el('h3', '', it.title));
-      const who = [it.speaker, it.room].filter(Boolean).join(', ');
-      if (who) body.append(el('p', '', who));
-      const time = el('time', '', it.time);
-      if (it.end) time.append(el('small', '', 'to ' + it.end));
-      li.append(time, body);
-      if (it.type) li.append(el('span', 'tag', it.type));
+      const li = el('li', it.room ? 'slot ' + (rooms.indexOf(it.room) ? 'right' : 'left') : 'pause');
+      const from = marks.indexOf(it.time) + 1;
+      li.style.setProperty('--r', from + ' / ' + (it.end ? marks.indexOf(it.end) + 1 : from + 1));
+      if (it.type) li.dataset.type = it.type.toLowerCase();
+      const when = el('time', '', it.time);
+      if (it.end) when.append(el('span', '', ' to ' + it.end));
+      if (it.room) {
+        const meta = el('div', 'slot-meta');
+        if (it.type) meta.append(el('span', 'tag', it.type));
+        meta.append(when, el('span', 'room', it.room));
+        li.append(meta, el('h3', '', it.title));
+        if (it.speaker) {
+          const sp = speakers.find(s => s.name === it.speaker);
+          const who = el('p', 'who');
+          const face = el('span', 'face', it.speaker.split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase());
+          if (sp && sp.photo) {
+            const img = el('img');
+            img.src = sp.photo; img.alt = ''; img.loading = 'lazy';
+            img.onerror = () => img.remove();
+            face.appendChild(img);
+          }
+          who.append(face, el('span', '', it.speaker));
+          li.append(who);
+        }
+        li.addEventListener('pointermove', e => {
+          const r = li.getBoundingClientRect();
+          li.style.setProperty('--cx', (e.clientX - r.left) + 'px'); li.style.setProperty('--cy', (e.clientY - r.top) + 'px');
+        }, { passive: true });
+      } else {
+        li.append(when, el('h3', '', it.title));
+      }
+      slots.push([li, it]);
       list.appendChild(li);
     });
+    const sun = el('li', 'sun'); sun.setAttribute('aria-hidden', 'true');
+    list.appendChild(sun);
+
+    const head = el('div', 'agenda-rooms');
+    head.setAttribute('aria-hidden', 'true');
+    rooms.slice(0, 2).forEach(r => head.append(el('b', '', r)));
     const note = day.querySelector('.note');
-    const title = el('h3', 'agenda-title', 'The schedule');
-    (note || day.lastElementChild).after(title, list);
+    const title = el('h3', 'agenda-title', 'The schedule, hour by hour');
+    (note || day.lastElementChild).after(title, head, list);
     if (note) note.remove();
+
+    // The sun travels down the spine as you scroll and lights what it passes.
+    let queued = false;
+    const travel = () => {
+      queued = false;
+      const r = list.getBoundingClientRect();
+      const p = Math.max(0, Math.min(r.height, innerHeight * .68 - r.top));
+      list.style.setProperty('--p', p + 'px');
+      [...ticks, ...slots.map(s => s[0])].forEach(n => n.classList.toggle('lit', n.offsetTop <= p));
+    };
+    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(travel); } };
+    addEventListener('scroll', ask, { passive: true });
+    addEventListener('resize', ask);
+    travel();
+
+    // On the day itself, mark what is on stage right now (Tunis time, UTC+1).
+    const dayStart = EVENT_START - ((EVENT_START.getUTCHours() + 1) * 60 + EVENT_START.getUTCMinutes()) * 60000;
+    const live = () => {
+      const now = (Date.now() - dayStart) / 60000;
+      slots.forEach(([li, it]) => li.classList.toggle('now', !!it.end && now >= mins(it.time) && now < mins(it.end)));
+    };
+    live(); setInterval(live, 30000);
   }
 })();
 
