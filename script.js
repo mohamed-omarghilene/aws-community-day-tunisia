@@ -1,5 +1,5 @@
 // ---- Event settings: edit here ----
-const EVENT_START = new Date('2026-12-15T09:00:00+01:00');
+const EVENT_START = new Date('2026-12-15T08:30:00+01:00');
 const REGISTER_URL = 'https://www.meetup.com/aws-user-group-tunisia/';
 
 const root = document.documentElement;
@@ -147,7 +147,9 @@ tick();
       body.append(el('h3', '', it.title));
       const who = [it.speaker, it.room].filter(Boolean).join(', ');
       if (who) body.append(el('p', '', who));
-      li.append(el('time', '', it.time), body);
+      const time = el('time', '', it.time);
+      if (it.end) time.append(el('small', '', 'to ' + it.end));
+      li.append(time, body);
       if (it.type) li.append(el('span', 'tag', it.type));
       list.appendChild(li);
     });

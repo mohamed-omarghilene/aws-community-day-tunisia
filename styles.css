@@ -303,6 +303,7 @@ a.sp-name:hover { color: var(--purple-soft); }
 .agenda { list-style: none; margin: 1.5rem 0 0; padding: 0; border-bottom: 1px solid var(--line); }
 .agenda li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr) auto; gap: .35rem 1.5rem; align-items: baseline; padding: 1.15rem 0; border-top: 1px solid var(--line); }
 .agenda time { font-size: 1.5rem; font-weight: 200; font-variant-numeric: tabular-nums; color: var(--purple-soft); }
+.agenda time small { display: block; margin-top: .2rem; font-size: .85rem; font-weight: 400; color: var(--mute); }
 .agenda h3 { font-size: 1.2rem; }
 .agenda p { color: var(--mute); font-size: .98rem; }
 .agenda .tag { font-size: .8rem; border: 1px solid var(--purple); color: var(--purple-soft); border-radius: 99px; padding: .15rem .75rem; white-space: nowrap; }
